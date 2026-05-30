@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cacheeync",
+        "uuid": 7638480,
+        "checksum": "1bofa"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
